@@ -1,0 +1,12 @@
+#ifndef LAB3_MPI_COLORS_H
+#define LAB3_MPI_COLORS_H
+
+// ANSI colors
+#define RESET "\033[0m"
+#define RED "\033[31m"
+#define GREEN "\033[32m"
+#define YELLOW  "\033[33m"
+#define BOLD    "\033[1m"
+#define BLUE    "\033[34m"
+
+#endif //LAB3_MPI_COLORS_H
