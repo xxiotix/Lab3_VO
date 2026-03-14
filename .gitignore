@@ -1,0 +1,18 @@
+# CLion
+.idea/
+*.iml
+
+# CMake
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+
+# Binaries
+*.exe
+*.out
+*.o
+*.obj
+*.dll
+
+# Logs
+*.log
